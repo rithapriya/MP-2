@@ -7,4 +7,4 @@
 
 
 
-<img width="1027" height="726" alt="Screenshot 2026-11-29 123546" src="https://github.com/user-attachments/assets/7e262fb7-fbf9-4c6c-95e2-af3380c664c3" />
+<img width="1205" height="835" alt="image" src="https://github.com/user-attachments/assets/8b67f0f3-e69b-491d-8874-dc8501b1a6a4" />
